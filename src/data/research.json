@@ -1,8 +1,8 @@
 {
- "exported_utc": "2026-11-21T14:03:28+00:00",
- "ledger_rows": 380,
+ "exported_utc": "2026-12-15T07:53:46+00:00",
+ "ledger_rows": 381,
  "first_run_utc": "2026-11-12T16:43:13+00:00",
- "last_run_utc": "2026-11-20T08:20:30+00:00",
+ "last_run_utc": "2026-12-10T03:25:28+00:00",
  "periods": {
   "dev": {
    "start": "2010-06-01",
@@ -55054,6 +55054,36 @@
     "day_end": 5,
     "roll": 1
    }
+  },
+  {
+   "strategy": "purple_levels_rth",
+   "label": "5m \u00b7 all four level sets \u00b7 08:30\u201313:30 Chicago \u00b7 strict fills",
+   "hash": "7955f919e3e9",
+   "period": "forward",
+   "run_utc": "2026-12-10T03:25:28+00:00",
+   "params": {
+    "confirm": 4,
+    "expire_candles": 4,
+    "fills": "through1",
+    "levels": "all",
+    "rr": 1.0,
+    "tf": "5m"
+   },
+   "trades": 0,
+   "net": 0.0,
+   "profit_factor": 0.0,
+   "win_rate": 0.0,
+   "max_drawdown": 0.0,
+   "pass_rate": 0.0,
+   "seq_passes": 0,
+   "seq_fails": 0,
+   "cost_per_pass": null,
+   "years_positive": 0,
+   "years_total": 0,
+   "best_of": 1,
+   "years": [],
+   "equity": [],
+   "exits": {}
   }
  ]
 }
